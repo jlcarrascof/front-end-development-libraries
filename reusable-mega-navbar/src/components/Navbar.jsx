@@ -1,3 +1,3 @@
-export function Navbar() {
-    
-}
+export const Navbar = () => {
+  return <nav className="navbar"></nav>;
+};
