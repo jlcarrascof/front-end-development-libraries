@@ -1,4 +1,5 @@
 export const Navbar = () => {
+  const [isOpen, setIsOpen] = React.useState(false);
   return (
     <nav className="navbar">
       <ul>
