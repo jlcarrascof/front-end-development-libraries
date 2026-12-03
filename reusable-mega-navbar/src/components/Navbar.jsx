@@ -1,5 +1,6 @@
 export const Navbar = () => {
   const [isOpen, setIsOpen] = React.useState(false);
+
   return (
     <nav className="navbar">
       <ul>
@@ -10,7 +11,7 @@ export const Navbar = () => {
           <a href="#">Widgets</a>
         </li>
         <li className="nav-item">
-          <button aria-expanded="false">Apps</button>
+          <button aria-expanded={isOpen ? "true" : "false"}>Apps</button>
           <ul className="sub-menu" aria-label="Apps">
             <li><a href="#">Calendar</a></li>
             <li><a href="#">Chat</a></li>
