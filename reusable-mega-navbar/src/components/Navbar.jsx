@@ -12,7 +12,7 @@ export const Navbar = () => {
         </li>
         <li className="nav-item">
           <button aria-expanded={isOpen ? "true" : "false"}>Apps</button>
-          <ul className="sub-menu" aria-label="Apps">
+          <ul className={isOpen ? "sub-menu sub-menu--open" : "sub-menu"} aria-label="Apps">
             <li><a href="#">Calendar</a></li>
             <li><a href="#">Chat</a></li>
             <li><a href="#">Email</a></li>
