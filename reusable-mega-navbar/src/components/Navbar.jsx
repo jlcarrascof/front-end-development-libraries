@@ -1,5 +1,7 @@
+import { useState } from 'react'
+
 export const Navbar = () => {
-  const [isOpen, setIsOpen] = React.useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <nav className="navbar">
@@ -11,16 +13,25 @@ export const Navbar = () => {
           <a href="#">Widgets</a>
         </li>
         <li className="nav-item">
-          <button aria-expanded={isOpen ? "true" : "false"}
-          onClick={() => setIsOpen(!isOpen)}
-          >Apps</button>
+          <button
+            aria-expanded={isOpen ? "true" : "false"}
+            onClick={() => setIsOpen(!isOpen)}
+          >
+            Apps
+          </button>
           <ul
             className={isOpen ? "sub-menu sub-menu--open" : "sub-menu"}
             aria-label="Apps"
           >
-            <li><a href="#">Calendar</a></li>
-            <li><a href="#">Chat</a></li>
-            <li><a href="#">Email</a></li>
+            <li>
+              <a href="#">Calendar</a>
+            </li>
+            <li>
+              <a href="#">Chat</a>
+            </li>
+            <li>
+              <a href="#">Email</a>
+            </li>
           </ul>
         </li>
       </ul>
