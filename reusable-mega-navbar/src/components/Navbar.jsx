@@ -9,8 +9,18 @@ export const Navbar = () => {
           <a href="#">Widgets</a>
         </li>
         <li className="nav-item">
-          <button aria-expanded="false">Apps</button>
-          <ul className="sub-menu" aria-label="Apps"></ul>
+          <button aria-expanded="false">Apps</button>          
+          <ul className="sub-menu" aria-label="Apps">
+            <li>
+              <a href="#"></a>
+            </li>
+            <li>
+              <a href="#"></a>
+            </li>
+            <li>
+              <a href="#"></a>
+            </li>
+          </ul>         
         </li>
       </ul>
     </nav>
