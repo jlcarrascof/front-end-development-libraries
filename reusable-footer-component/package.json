@@ -14,7 +14,8 @@
     "sync:fcc": "node scripts/sync-fcc.mjs",
     "dev:app": "vite",
     "dev:fcc": "serve fcc -l 4174",
-    "dev:all": "concurrently -n app,fcc,test -c green,cyan,magenta \"npm:dev:app\" \"npm:dev:fcc\" \"npm:test:fcc:watch\""
+    "dev:all": "concurrently -n app,fcc,test -c green,cyan,magenta \"npm:dev:app\" \"npm:dev:fcc\" \"npm:test:fcc:watch\"",
+    "check": "npm run lint && npm run test:fcc && npm run build"
   },
   "dependencies": {
     "react": "^19.3.1",
