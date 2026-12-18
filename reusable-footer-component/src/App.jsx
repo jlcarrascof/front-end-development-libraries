@@ -1,5 +1,7 @@
+import { Footer } from '../index.jsx';
+
 function App() {
-  return null
+  return <Footer />;
 }
 
 export default App
