@@ -114,3 +114,14 @@
     text-align: left;
   }
 }
+
+.footer-columns a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-columns a,
+  .footer-columns a::after {
+    transition: none;
+  }
+}
