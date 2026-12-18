@@ -98,3 +98,19 @@
   letter-spacing: 0.04em;
   text-align: center;
 }
+
+@media (max-width: 640px) {
+  .site-footer {
+    padding-block: 2.25rem;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-copy {
+    font-size: 0.82rem;
+    text-align: left;
+  }
+}
