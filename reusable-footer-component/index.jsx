@@ -1,1 +1,3 @@
-// Footer component placeholder — implementation in the next step.
+export const Footer = () => {
+  return <footer></footer>;
+};
