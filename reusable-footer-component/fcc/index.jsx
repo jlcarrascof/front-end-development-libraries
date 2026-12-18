@@ -1,6 +1,6 @@
 export const Footer = () => {
   return (
-    <footer>
+    <footer className="site-footer">
       <div className="footer-columns">
         <ul>
           <li><a href="#">Work</a></li>
