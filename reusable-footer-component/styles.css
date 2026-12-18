@@ -1,0 +1,11 @@
+:root {
+  --footer-bg: #0f2e2a;
+  --footer-bg-soft: #143d37;
+  --footer-text: #f7f2e8;
+  --footer-muted: #cdc2b2;
+  --footer-accent: #e8b25a;
+  --footer-border: rgba(247, 242, 232, 0.16);
+  --footer-font-sans: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  --footer-font-serif: Georgia, 'Times New Roman', serif;
+  --footer-space: clamp(1.25rem, 4vw, 3rem);
+}
