@@ -9,3 +9,54 @@
   --footer-font-serif: Georgia, 'Times New Roman', serif;
   --footer-space: clamp(1.25rem, 4vw, 3rem);
 }
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: var(--footer-space);
+  border-top: 4px solid var(--footer-accent);
+  background: linear-gradient(135deg, var(--footer-bg), var(--footer-bg-soft));
+  color: var(--footer-text);
+  font-family: var(--footer-font-sans);
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 5vw, 4rem);
+  max-width: 72rem;
+  margin: 0 auto;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--footer-border);
+}
+
+.footer-columns ul {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-columns ul::before {
+  content: '';
+  width: 2rem;
+  height: 2px;
+  margin-bottom: 0.35rem;
+  background: var(--footer-accent);
+}
+
+.footer-copy {
+  max-width: 72rem;
+  margin: 1.5rem auto 0;
+  color: var(--footer-muted);
+  font-family: var(--footer-font-serif);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
