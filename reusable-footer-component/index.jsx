@@ -15,6 +15,7 @@ export const Footer = () => {
           <li>GitHub</li>
         </ul>
       </div>
+      <p className="footer-copy">© 2026 Reusable Footer. All rights reserved.</p>
     </footer>
   );
 };
