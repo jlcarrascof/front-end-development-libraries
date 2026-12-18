@@ -1,7 +1,8 @@
 {
   "name": "reusable-footer-component",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "A reusable footer component built with React and Vite for the freeCodeCamp challenge.",
   "type": "module",
   "scripts": {
     "dev": "vite",
