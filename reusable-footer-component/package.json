@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test:fcc": "vitest run",
-    "test:fcc:watch": "vitest"
+    "test:fcc:watch": "vitest",
+    "sync:fcc": "node scripts/sync-fcc.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
