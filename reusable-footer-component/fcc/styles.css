@@ -14,14 +14,7 @@ body {
   margin: 0;
 }
 
-#root {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
 .site-footer {
-  margin-top: auto;
   padding: var(--footer-space);
   border-top: 4px solid var(--footer-accent);
   background: linear-gradient(135deg, var(--footer-bg), var(--footer-bg-soft));
