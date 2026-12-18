@@ -51,6 +51,44 @@
   background: var(--footer-accent);
 }
 
+.footer-columns a {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 2px;
+  color: var(--footer-text);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-columns a::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--footer-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.footer-columns a:hover {
+  color: var(--footer-accent);
+}
+
+.footer-columns a:hover::after {
+  transform: scaleX(1);
+}
+
+.footer-columns a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--footer-accent);
+  outline-offset: 4px;
+}
+
 .footer-copy {
   max-width: 72rem;
   margin: 1.5rem auto 0;
